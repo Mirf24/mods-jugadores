@@ -14,7 +14,6 @@ b8888a817550950b1dc8815ffb94f5e6c35ea129f08a8ae3aecc55ff1053ed65	create-fly-26.3
 ec6c9dbd884d68ae071fdc96cbdd91f2a5256bf3085a3b457e475827b31cad19	fabric-api-0.167.0+26.3.jar	https://cdn.modrinth.com/data/P7dR8mSH/versions/lPHkrIVF/fabric-api-0.167.0%2B26.3.jar	fabric-api
 0ce57e04f7dc1672d00b610d04992855bd21edcb39c6a1fb7ef5cbeb040d0e9e	hc-fotos.jar	-	hc_fotos
 83ab4d3013dd56ac05ae503a2f596968911001c4ef3d82c59c5c79e64c34dd98	iris-fabric-1.11.7+mc26.3.jar	https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar	iris
-7665547a829a2a4dc81c642e8b700e8c02e0029d7484853c1313991d112a0cce	jei-26.3-fabric-31.25.0.136.jar	https://cdn.modrinth.com/data/u6dRKJwZ/versions/E9rh5OqA/jei-26.3-fabric-31.25.0.136.jar	jei
 b36043a4e6a234b614bfd68799a97a253e9f9041c6bb9efc8bb6d4f57f8bb060	mezz_config-26.3-fabric-0.7.3.jar	https://cdn.modrinth.com/data/7tEfOcA7/versions/OHxIqd3B/mezz_config-26.3-fabric-0.7.3.jar	mezz_config
 9a75ff34954b595f798e03117959d16d6a63258e277ec65a13d4d9caace234f7	OnlyHammersAndExcavators-26.3-0.1.jar	https://cdn.modrinth.com/data/OwtcCsNI/versions/PxIk8DtI/OnlyHammersAndExcavators-26.3-0.1.jar	onlyhammersandexcavators
 18e03267249f61b7cc1418be3824ae5da4a12d9e713fc989481b6a87efafee12	RoughlyEnoughItems-26.3.824.jar	https://cdn.modrinth.com/data/nfn13YXA/versions/rKsAE6bX/RoughlyEnoughItems-26.3.824.jar	roughlyenoughitems
